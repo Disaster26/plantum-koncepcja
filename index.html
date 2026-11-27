@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Projektowanie ogrodów i terenów zieleni Łódź, Warszawa - Plantum architektura krajobrazu</title>
+<meta name="description" content="Plantum: architekci krajobrazu z Łodzi i Warszawy. Projekt, urządzanie i pielęgnacja ogrodów prywatnych oraz zieleni przy firmach i osiedlach, dachy zielone. Tel. 603 509 680.">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(max-width:640px)" href="img/hero-p-720.webp" imagesrcset="img/hero-p-720.webp 720w, img/hero-p-1154.webp 1154w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:641px)" href="img/hero-1600.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w, img/hero-1600.webp 1600w, img/hero-2000.webp 2000w, img/hero-2560.webp 2560w" imagesizes="100vw" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2302583B'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(fonts/figtree.woff2) format("woff2")}
+:root{--z:#02583B;--z-d:#013F2A;--z-j:#E6F0EB;--ink:#0D1F17;--txt:#25302A;--mut:#5B6660;--szary:#F2F5F3;--linia:#DDE4E0;--w:1240px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:400 17px/1.65 Figtree,"Helvetica Neue",Arial,sans-serif;color:var(--txt);background:#fff;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:650;line-height:1.1;color:var(--ink);margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(30px,3.3vw,48px)}
+h3{font-size:21px;letter-spacing:-.005em}
+p{margin:0}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+/* przycisk: kropka-korona z logo */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 28px 0 20px;border-radius:27px;font:600 17px/1 Figtree,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.btn::before{content:"";width:14px;height:14px;border-radius:50%;background:currentColor;flex:none;transition:transform .25s}
+.btn:hover::before{transform:scale(1.35)}
+.btn-z{background:var(--z);color:#fff}
+.btn-z:hover{background:var(--z-d)}
+.btn-b{background:#fff;color:var(--z)}
+.btn-b:hover{background:var(--z-j)}
+.btn-o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+.btn-o::before{display:none}
+.btn-o{padding:0 26px}
+.btn-o:hover{background:rgba(255,255,255,.12)}
+/* nagłówek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:56px;height:56px}
+.logo span{font-size:14px;line-height:1.25;color:var(--mut)}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{text-decoration:none;font-size:16px;font-weight:500}
+.menu a:hover{color:var(--z)}
+.menu .tel{font-weight:650;color:var(--z)}
+.burger{display:none;width:48px;height:48px;border:0;background:none;padding:12px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 0;border-radius:2px}
+/* pierwszy ekran */
+.hero{position:relative;color:#fff;background:var(--z-d);overflow:hidden}
+.hero img.tlo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(1,40,26,.86) 0%,rgba(1,40,26,.62) 38%,rgba(1,40,26,.12) 68%,rgba(1,40,26,0) 100%)}
+.hero-tresc{position:relative;z-index:2;min-height:min(calc(100svh - 72px),980px);display:flex;align-items:center;padding:72px 0}
+.hero-tresc .wrap{width:100%}
+.hero-txt{max-width:700px}
+.hero h1{color:#fff;font-size:clamp(40px,3.9vw,66px);line-height:1.05}
+.hero .lead{margin-top:22px;font-size:clamp(18px,1.4vw,21px);line-height:1.55;color:rgba(255,255,255,.92);max-width:520px}
+.hero .akcje{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .podpis{position:absolute;z-index:2;right:24px;bottom:20px;font-size:14px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.75)}
+/* korony: kółka rosnące jak rośliny */
+.korony{display:flex;align-items:center;gap:10px}
+.korony i{display:block;border-radius:50%;background:var(--z);flex:none}
+/* idea */
+.idea{padding:clamp(72px,9vw,128px) 0}
+.idea .siatka{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center}
+.hasla{list-style:none;margin:0;padding:0}
+.hasla li{display:flex;align-items:center;gap:20px;font-size:clamp(27px,2.8vw,42px);font-weight:650;line-height:1.15;color:var(--ink);letter-spacing:-.015em;padding:14px 0;border-bottom:1px solid var(--linia)}
+.hasla li:first-child{border-top:1px solid var(--linia)}
+.hasla .k{width:46px;display:flex;justify-content:center;flex:none}
+.hasla .k i{display:block;border-radius:50%;background:var(--z)}
+.hasla li:nth-child(1) .k i{width:12px;height:12px}
+.hasla li:nth-child(2) .k i{width:24px;height:24px}
+.hasla li:nth-child(3) .k i{width:40px;height:40px}
+.idea .opis{margin-top:30px;font-size:18px;color:var(--txt);max-width:560px}
+.idea .opis+.opis{margin-top:14px}
+.fakty{margin:30px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;max-width:600px}
+.fakty li{position:relative;padding-left:22px;font-size:16px;line-height:1.45;color:var(--mut)}
+.fakty li::before{content:"";position:absolute;left:0;top:6px;width:10px;height:10px;border-radius:50%;border:2px solid var(--z)}
+.fakty b{color:var(--ink);font-weight:600}
+.foto-kolo{position:relative}
+.foto-kolo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+/* od planu do ogrodu */
+.plan{background:var(--szary);padding:clamp(72px,9vw,128px) 0}
+.plan .naglowek{max-width:760px}
+.plan .naglowek p{margin-top:18px;font-size:18px;color:var(--mut)}
+.plan .siatka{margin-top:52px;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,5vw,80px);align-items:start}
+.rzut{margin:0;background:#fff;padding:18px;border:1px solid var(--linia);border-radius:4px}
+.rzut img{width:100%;height:auto}
+.rzut figcaption{margin-top:12px;font-size:14px;color:var(--mut)}
+.etapy{list-style:none;margin:0;padding:0;position:relative}
+.etapy::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;width:2px;background:var(--linia)}
+.etapy li{position:relative;display:grid;grid-template-columns:48px 1fr;gap:20px;padding:0 0 34px}
+.etapy li:last-child{padding-bottom:0}
+.etapy .k{width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:var(--szary);position:relative;z-index:1}
+.etapy .k i{display:block;border-radius:50%;background:var(--z)}
+.etapy li:nth-child(1) .k i{width:10px;height:10px}
+.etapy li:nth-child(2) .k i{width:20px;height:20px}
+.etapy li:nth-child(3) .k i{width:32px;height:32px}
+.etapy li:nth-child(4) .k i{width:46px;height:46px}
+.etapy h3{margin-top:10px}
+.etapy p{margin-top:8px;color:var(--mut);font-size:16.5px}
+/* realizacje */
+.realizacje{padding:clamp(72px,9vw,128px) 0 clamp(64px,8vw,112px)}
+.realizacje .gora{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.realizacje .gora p{margin-top:16px;font-size:18px;color:var(--mut);max-width:620px}
+.strzalki{display:flex;gap:10px;flex:none}
+.strzalki button{width:52px;height:52px;border-radius:50%;border:2px solid var(--z);background:#fff;color:var(--z);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.strzalki button:hover{background:var(--z);color:#fff}
+.strzalki svg{width:20px;height:20px}
+.tor{margin-top:40px;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(24px,calc((100vw - var(--w))/2 + 24px));scroll-padding:0 max(24px,calc((100vw - var(--w))/2 + 24px));cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none}
+.tor.ciag a{pointer-events:none}
+.tor figure{margin:0;flex:0 0 clamp(260px,25vw,340px);scroll-snap-align:start}
+.tor img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;user-select:none;-webkit-user-drag:none}
+.tor figcaption{margin-top:14px;display:flex;gap:12px;align-items:flex-start}
+.tor figcaption i{width:12px;height:12px;border-radius:50%;background:var(--z);flex:none;margin-top:6px}
+.tor figcaption b{display:block;font-weight:600;color:var(--ink);font-size:17px;line-height:1.3}
+.tor figcaption span{display:block;font-size:14.5px;color:var(--mut);margin-top:2px}
+.rodzaje{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px 34px}
+.rodzaje a{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--z)}
+.rodzaje a::before{content:"";width:9px;height:9px;border-radius:50%;border:2px solid var(--z)}
+.rodzaje a:hover{text-decoration:underline}
+/* zieleń przy firmach - sekcja ciemna */
+.firmy{background:var(--z);color:#fff;overflow:hidden}
+.firmy .siatka{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.firmy .foto{position:relative}
+.firmy .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.firmy .tresc{padding:clamp(64px,7vw,104px) clamp(24px,5vw,80px)}
+.firmy h2{color:#fff}
+.firmy .tresc>p{margin-top:18px;font-size:18px;color:rgba(255,255,255,.88);max-width:560px}
+.lista{list-style:none;margin:34px 0 0;padding:0;max-width:580px}
+.lista li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-top:1px solid rgba(255,255,255,.2)}
+.lista li::before{content:"";width:14px;height:14px;border-radius:50%;background:#fff;margin-top:5px}
+.lista b{display:block;color:#fff;font-weight:600;font-size:17.5px}
+.lista span{display:block;color:rgba(255,255,255,.8);font-size:15.5px;margin-top:2px}
+.firmy .btn{margin-top:34px}
+/* kontakt */
+.kontakt{padding:clamp(72px,9vw,128px) 0;background:#fff}
+.kontakt .siatka{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,6vw,96px);align-items:start}
+.kontakt .lead{margin-top:18px;font-size:18px;color:var(--mut);max-width:520px}
+.potrzebne{list-style:none;margin:26px 0 0;padding:0}
+.potrzebne li{display:flex;gap:14px;align-items:center;padding:8px 0;font-size:17px}
+.potrzebne li i{display:block;border-radius:50%;background:var(--z);flex:none}
+.biura{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.biura div{padding-top:18px;border-top:2px solid var(--z)}
+.biura b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
+.biura p{font-size:16px;line-height:1.55;color:var(--txt)}
+.biura a{text-decoration:none;font-weight:600;color:var(--z)}
+.tel-duzy{display:inline-block;margin-top:30px;font-size:clamp(30px,3vw,40px);font-weight:700;color:var(--z);text-decoration:none;letter-spacing:-.01em}
+.mail{display:block;margin-top:4px;font-size:18px;font-weight:600;color:var(--ink);text-decoration:none}
+.uwaga{margin-top:20px;font-size:15px;color:var(--mut);max-width:520px}
+form{background:var(--szary);padding:clamp(24px,3.5vw,44px);border-radius:4px}
+form h3{font-size:24px}
+.pole{margin-top:18px}
+.dwa{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
+input,textarea,select{width:100%;font:400 16px/1.4 Figtree,Arial,sans-serif;padding:14px 15px;border:1px solid #C9D3CE;border-radius:4px;background:#fff;color:var(--txt)}
+textarea{min-height:130px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--z);outline-offset:1px;border-color:var(--z)}
+.plik{display:flex;align-items:center;gap:12px;padding:14px 15px;border:1px dashed #9FB3A9;border-radius:4px;background:#fff;font-size:15px;color:var(--mut)}
+.plik i{width:14px;height:14px;border-radius:50%;border:2px solid var(--z);flex:none}
+form .btn{margin-top:24px}
+.komunikat{display:none;margin-top:16px;padding:14px 16px;background:#fff;border-left:4px solid var(--z);font-size:15px}
+/* stopka */
+.stopka{background:var(--szary);padding:44px 0;font-size:15px;color:var(--mut);border-top:1px solid var(--linia)}
+.stopka .wrap{display:grid;grid-template-columns:auto 1fr 1fr auto;gap:28px 40px;align-items:center}
+.stopka img{width:64px;height:64px}
+.stopka b{color:var(--ink);font-weight:600}
+.stopka a{text-decoration:none}
+.stopka .prawa{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* telefon */
+@media (max-width:1080px){
+ .menu{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px;border-bottom:1px solid var(--linia);box-shadow:0 18px 30px rgba(13,31,23,.08)}
+ .menu.otwarte{display:flex}
+ .menu a{padding:15px 0;border-bottom:1px solid var(--linia);font-size:18px}
+ .menu .tel{border:0;margin-top:8px}
+ .burger{display:block}
+ .idea .siatka,.plan .siatka,.kontakt .siatka{grid-template-columns:1fr}
+ .firmy .siatka{grid-template-columns:1fr;min-height:0}
+ .firmy .foto{height:min(62vw,460px)}
+ .foto-kolo{max-width:560px}
+ .stopka .wrap{grid-template-columns:1fr 1fr}
+ .stopka .prawa{align-items:flex-start}
+}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .wrap{padding:0 20px}
+ .top .wrap{height:64px}
+ html{scroll-padding-top:64px}
+ .menu{top:64px}
+ .logo img{width:48px;height:48px}
+ .logo span{display:none}
+ .hero img.tlo{object-position:50% 15%}
+ .hero::after{background:linear-gradient(180deg,rgba(1,40,26,.35) 0%,rgba(1,40,26,.6) 40%,rgba(1,40,26,.9) 100%)}
+ .hero-tresc{min-height:calc(100svh - 64px);align-items:flex-end;padding:56px 0 36px}
+ .hero h1{font-size:clamp(34px,9.6vw,44px)}
+ .hero .lead{margin-top:16px;font-size:17px}
+ .hero .akcje{margin-top:26px;gap:10px;flex-direction:column;align-items:stretch}
+ .hero .akcje .btn{justify-content:center}
+ .hero .podpis{display:none}
+ .hasla li{gap:14px;padding:12px 0}
+ .hasla .k{width:40px}
+ .fakty{grid-template-columns:1fr}
+ .realizacje .gora{display:block}
+ .strzalki{display:none}
+ .tor{gap:14px;padding:0 20px;scroll-padding:0 20px}
+ .tor figure{flex-basis:76vw}
+ .biura{grid-template-columns:1fr}
+ .dwa{grid-template-columns:1fr;gap:0}
+ .stopka .wrap{grid-template-columns:1fr 1fr;gap:22px 20px;font-size:14px}
+ .stopka img{width:56px;height:56px}
+}
+@media (max-width:640px) and (max-height:700px){
+ .hero-tresc{padding:32px 0 24px}
+ .hero h1{font-size:clamp(31px,8.8vw,38px)}
+ .hero .lead{font-size:16px;margin-top:12px}
+ .hero .akcje{margin-top:24px}
+ .btn{min-height:50px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Plantum - strona główna"><img src="img/logo-96.webp" width="56" height="56" alt="Plantum design"><span>architektura<br>krajobrazu</span></a>
+  <nav class="menu" id="menu" aria-label="Menu">
+   <a href="#idea">O nas</a>
+   <a href="#plan">Projektowanie</a>
+   <a href="#firmy">Urządzanie zieleni</a>
+   <a href="#realizacje">Realizacje</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="tel" href="tel:+48603509680">603 509 680</a>
+  </nav>
+  <button class="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <picture><source media="(max-width:640px)" srcset="img/hero-p-720.webp 720w, img/hero-p-1154.webp 1154w" sizes="100vw" width="1154" height="2051"><img class="tlo" src="img/hero-1600.webp" srcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w, img/hero-1600.webp 1600w, img/hero-2000.webp 2000w, img/hero-2560.webp 2560w" sizes="100vw" width="2560" height="1778" fetchpriority="high" alt="Trawy ozdobne, drewniany taras i kamienna niecka z wodą w ogrodzie zaprojektowanym przez Plantum w Łodzi"></picture>
+ <div class="hero-tresc">
+  <div class="wrap">
+   <div class="hero-txt">
+    <h1>Projektowanie i urządzanie ogrodów. Nie ma dwóch takich samych.</h1>
+    <p class="lead">Architekci krajobrazu z Łodzi i Warszawy. Koncepcja, projekt, wykonanie i pielęgnacja ogrodów prywatnych oraz zieleni przy firmach i osiedlach.</p>
+    <div class="akcje">
+     <a class="btn btn-b" href="#kontakt">Zapytaj o projekt ogrodu</a>
+     <a class="btn btn-o" href="tel:+48603509680">Zadzwoń: 603 509 680</a>
+    </div>
+   </div>
+  </div>
+ </div>
+ <p class="podpis">Ogród z liniami prostymi, Łódź</p>
+</section>
+
+<section class="idea" id="idea">
+ <div class="wrap siatka">
+  <div>
+   <ul class="hasla">
+    <li><span class="k"><i></i></span>Nie ma dwóch takich samych osób.</li>
+    <li><span class="k"><i></i></span>Nie ma dwóch takich samych roślin.</li>
+    <li><span class="k"><i></i></span>Nie ma dwóch takich samych ogrodów.</li>
+   </ul>
+   <p class="opis">Dlatego nie mamy gotowych wzorów. Projekt zaczynamy od rozmowy o tym, jak Państwo żyją i ile czasu chcą poświęcać ogrodowi, a dopiero potem dobieramy styl, rośliny i materiały.</p>
+   <p class="opis">Nasz zespół projektowy to trzech dyplomowanych architektów krajobrazu, każdy z innym upodobaniem: od ogrodów romantycznych w stylu angielskim, przez bioróżnorodność, po ogrody modernistyczne i monochromatyczne. Nad każdą koncepcją pracujemy razem, a projektant zwykle prowadzi potem nadzór nad wykonaniem.</p>
+   <ul class="fakty">
+    <li><b>Od 2006 roku</b> w branży, od 2013 jako zespół Plantum</li>
+    <li><b>Własne brygady ogrodnicze</b>, prace na terenie całej Polski</li>
+    <li><b>Członkowie</b> Stowarzyszenia Architektury Krajobrazu i Polskiego Stowarzyszenia Dachy Zielone</li>
+    <li><b>Nasze ogrody</b> pokazywano w programie „Maja w ogrodzie”</li>
+   </ul>
+  </div>
+  <div class="foto-kolo">
+   <img src="img/hortensje-720.webp" srcset="img/hortensje-720.webp 720w, img/hortensje-1200.webp 1200w" sizes="(min-width:1080px) 520px, 92vw" width="720" height="480" loading="lazy" alt="Kwitnące hortensje bukietowe przed nowoczesnym domem w minimalistycznym ogrodzie pod Łodzią">
+  </div>
+ </div>
+</section>
+
+<section class="plan" id="plan">
+ <div class="wrap">
+  <div class="naglowek">
+   <h2>Od kółka na planie do drzewa w ogrodzie</h2>
+   <p>Na projekcie każde drzewo to koło. Pilnujemy, żeby z tych kół wyrósł ogród, który pasuje do domu i do Państwa codzienności, a prace wszystkich branż na budowie nie wchodziły sobie w drogę.</p>
+  </div>
+  <div class="siatka">
+   <figure class="rzut">
+    <img src="img/plan-1200.webp" srcset="img/plan-720.webp 720w, img/plan-1200.webp 1200w" sizes="(min-width:1080px) 700px, 92vw" width="1200" height="817" loading="lazy" alt="Kolorowy rzut projektu koncepcyjnego ogrodu z drzewami, rabatami, trawnikiem i oczkiem wodnym">
+    <figcaption>Fragment projektu koncepcyjnego ogrodu przygotowanego przez Plantum</figcaption>
+   </figure>
+   <ol class="etapy">
+    <li><span class="k"><i></i></span><div><h3>Koncepcja</h3><p>Dopasowana do potrzeb i stylu życia, jest podstawą dalszych prac. Na prośbę dołączamy wizualizację ogrodu, komputerową albo rysowaną ręcznie.</p></div></li>
+    <li><span class="k"><i></i></span><div><h3>Projekt wykonawczy</h3><p>Szczegółowy projekt pozwala uniknąć przykrych niespodzianek na budowie. Uwzględnia brukarstwo, elektrykę, nawadnianie i wszystkie branże pracujące w ogrodzie.</p></div></li>
+    <li><span class="k"><i></i></span><div><h3>Wykonanie</h3><p>Nasze brygady robią wszystko: od prac ziemnych i brukarskich, przez instalacje i nawadnianie, po sadzenie roślin. Na prace i rośliny dajemy gwarancję.</p></div></li>
+    <li><span class="k"><i></i></span><div><h3>Pielęgnacja</h3><p>Pielęgnujemy ogrody albo przygotowujemy kalendarz prac dopasowany do konkretnego ogrodu. Cieszymy się, widząc, jak nasze ogrody rosną razem z nami.</p></div></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="realizacje" id="realizacje">
+ <div class="wrap gora">
+  <div>
+   <h2>Nasze ogrody i tereny zieleni</h2>
+   <p>Ogrody prywatne, zieleń przy osiedlach i siedzibach firm oraz rewitalizacje w mieście. Przeciągnij, żeby zobaczyć kolejne.</p>
+  </div>
+  <div class="strzalki">
+   <button type="button" data-kier="-1" aria-label="Poprzednie realizacje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+   <button type="button" data-kier="1" aria-label="Następne realizacje"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+ </div>
+ <div class="tor" tabindex="0" aria-label="Galeria realizacji">
+  <figure><img src="img/g-origami-480.webp" srcset="img/g-origami-480.webp 480w, img/g-origami-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Taras z wysokimi donicami pełnymi roślin z widokiem na zieleń parku"><figcaption><i></i><span><b>Ogród origami</b><span>Zieleń prywatna, Warszawa</span></span></figcaption></figure>
+  <figure><img src="img/g-gtc-480.webp" srcset="img/g-gtc-480.webp 480w, img/g-gtc-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Dziedziniec biurowca GTC z donicami i zielenią na stropie garażu"><figcaption><i></i><span><b>Biurowiec z zielonym dachem</b><span>Zieleń komercyjna, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-zagajnikowa-480.webp" srcset="img/g-zagajnikowa-480.webp 480w, img/g-zagajnikowa-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Rabaty z trawami ozdobnymi przy budynkach osiedla"><figcaption><i></i><span><b>Osiedle Zagajnikowa</b><span>Zieleń osiedlowa, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-sloneczny-480.webp" srcset="img/g-sloneczny-480.webp 480w, img/g-sloneczny-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Ogród przy nowoczesnym domu z podniesionymi rabatami i sosnami"><figcaption><i></i><span><b>Słoneczny ogród</b><span>Zieleń prywatna, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-neuca-480.webp" srcset="img/g-neuca-480.webp 480w, img/g-neuca-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Trawniki i rabaty przed falującym budynkiem siedziby firmy"><figcaption><i></i><span><b>Neuca</b><span>Zieleń komercyjna, Toruń</span></span></figcaption></figure>
+  <figure><img src="img/g-tuwima-480.webp" srcset="img/g-tuwima-480.webp 480w, img/g-tuwima-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Brzozy i rabaty na podwórzu odnowionej kamienicy"><figcaption><i></i><span><b>Tuwima 53</b><span>Rewitalizacja zieleni, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-zbiornik-480.webp" srcset="img/g-zbiornik-480.webp 480w, img/g-zbiornik-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Prostokątny zbiornik wodny z kamiennymi płytami i trawami"><figcaption><i></i><span><b>Ogród ze zbiornikiem wodnym</b><span>Zieleń prywatna, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-fuzja-480.webp" srcset="img/g-fuzja-480.webp 480w, img/g-fuzja-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Zielony pasaż między nowymi budynkami a ceglaną fabryką"><figcaption><i></i><span><b>Osiedle Fuzja</b><span>Zieleń osiedlowa, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-lesny-480.webp" srcset="img/g-lesny-480.webp 480w, img/g-lesny-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Ścieżka wśród drzew i krzewów w ogrodzie leśnym"><figcaption><i></i><span><b>Ogród leśny pod Warszawą</b><span>Zieleń prywatna</span></span></figcaption></figure>
+  <figure><img src="img/g-firma-480.webp" srcset="img/g-firma-480.webp 480w, img/g-firma-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Trawnik, żywopłot i rabaty przy budynku firmy"><figcaption><i></i><span><b>Teren zieleni przy firmie</b><span>Zieleń komercyjna, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-szary-480.webp" srcset="img/g-szary-480.webp 480w, img/g-szary-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Hortensje i rozchodniki przy białym murze w miejskim ogrodzie"><figcaption><i></i><span><b>Szary ogród</b><span>Zieleń prywatna, Łódź</span></span></figcaption></figure>
+  <figure><img src="img/g-sienkiewicza-480.webp" srcset="img/g-sienkiewicza-480.webp 480w, img/g-sienkiewicza-800.webp 800w" sizes="(min-width:1080px) 340px, 76vw" width="480" height="600" loading="lazy" draggable="false" alt="Drzewo i rabaty z białymi różami przy odnowionej kamienicy"><figcaption><i></i><span><b>Sienkiewicza 56</b><span>Rewitalizacja zieleni, Łódź</span></span></figcaption></figure>
+ </div>
+ <div class="wrap rodzaje">
+  <a href="#realizacje">Zieleń prywatna</a>
+  <a href="#realizacje">Zieleń osiedlowa</a>
+  <a href="#realizacje">Zieleń komercyjna</a>
+  <a href="#realizacje">Zieleń miejska</a>
+ </div>
+</section>
+
+<section class="firmy" id="firmy">
+ <div class="siatka">
+  <div class="foto"><img src="img/firmy-800.webp" srcset="img/firmy-800.webp 800w, img/firmy-1400.webp 1400w, img/firmy-2000.webp 2000w" sizes="(min-width:1080px) 90vw, 100vw" width="1400" height="878" loading="lazy" alt="Dziedziniec biurowca w Łodzi z zielenią urządzoną przez Plantum"></div>
+  <div class="tresc">
+   <h2>Zieleń przy firmach, osiedlach i w mieście</h2>
+   <p>Urządzamy nie tylko ogrody przydomowe. Zakładamy zieleń przy siedzibach firm i osiedlach, na stropach garaży i w parkach, z pełnym zapleczem technicznym.</p>
+   <ul class="lista">
+    <li><div><b>Dachy zielone</b><span>Na stropach i garażach, w systemach Optigruen, Zinco, Bauder i Isola Platon.</span></div></li>
+    <li><div><b>Nawadnianie</b><span>Automatyczne systemy na sprawdzonych produktach Hunter i Rain Bird.</span></div></li>
+    <li><div><b>Wycinki i nasadzenia zamienne</b><span>Pomagamy uzyskać zezwolenie na wycinkę i wkomponować nasadzenia zamienne w projekt.</span></div></li>
+    <li><div><b>Ochrona starszych drzew</b><span>Wiązania elastyczne koron typu Cobra i Gefa.</span></div></li>
+    <li><div><b>Harmonogram wszystkich branż</b><span>Brukarstwo, elektryka, hydraulika, stolarka i zieleń w jednym planie, bez konfliktów na budowie.</span></div></li>
+   </ul>
+   <a class="btn btn-b" href="#kontakt">Zapytaj o wycenę inwestycji</a>
+  </div>
+ </div>
+</section>
+
+<section class="kontakt" id="kontakt">
+ <div class="wrap siatka">
+  <div>
+   <h2>Opowiedzą nam Państwo o swoim ogrodzie?</h2>
+   <p class="lead">Nie mamy cennika z półki, bo każdy ogród jest inny. Do wyceny projektu wystarczy nam:</p>
+   <ul class="potrzebne">
+    <li><i style="width:10px;height:10px;margin:0 7px"></i>mapa do celów projektowych,</li>
+    <li><i style="width:17px;height:17px;margin:0 3.5px"></i>kilka zdjęć obecnego terenu,</li>
+    <li><i style="width:24px;height:24px"></i>kilka słów o ogrodzie, o jakim Państwo marzą.</li>
+   </ul>
+   <a class="tel-duzy" href="tel:+48603509680">603 509 680</a>
+   <a class="mail" href="mailto:biuro@plantum.pl">biuro@plantum.pl</a>
+   <div class="biura">
+    <div><b>Biuro Łódź</b><p>ul. Świętej Teresy 100<br><a href="tel:+48422445005">42 244 50 05</a><br>pn.-pt. 9.00-17.00</p></div>
+    <div><b>Biuro Warszawa</b><p><a href="tel:+48221109465">22 110 94 65</a></p></div>
+   </div>
+   <p class="uwaga">Często pracujemy w terenie, dlatego spotkanie najlepiej wcześniej umówić telefonicznie.</p>
+  </div>
+  <form id="formularz" novalidate>
+   <h3>Zapytanie o projekt lub wykonanie</h3>
+   <div class="dwa">
+    <div class="pole"><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" autocomplete="name"></div>
+    <div class="pole"><label for="f-tel">Telefon</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+   </div>
+   <div class="dwa">
+    <div class="pole"><label for="f-mail">E-mail</label><input id="f-mail" name="mail" type="email" autocomplete="email"></div>
+    <div class="pole"><label for="f-rodzaj">Czego dotyczy zapytanie</label><select id="f-rodzaj" name="rodzaj"><option>Ogród przydomowy</option><option>Zieleń przy firmie</option><option>Zieleń osiedlowa</option><option>Dach zielony</option><option>Pielęgnacja ogrodu</option></select></div>
+   </div>
+   <div class="pole"><label for="f-wiad">Miejscowość, powierzchnia i kilka słów o ogrodzie</label><textarea id="f-wiad" name="wiad"></textarea></div>
+   <div class="pole"><span class="plik"><i></i>Tu będzie można dołączyć mapę i zdjęcia terenu</span></div>
+   <button class="btn btn-z" type="submit">Wyślij zapytanie</button>
+   <p class="komunikat" role="status">To podgląd strony: formularz zacznie wysyłać zapytania na docelowej stronie.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <img src="img/logo-192.webp" width="64" height="64" loading="lazy" alt="Plantum design">
+  <span><b>PLANTUM s.c.</b><br>Maria Zakrzewska, Maciej Zakrzewski<br>ul. Świętej Teresy 100, Łódź</span>
+  <span><a href="tel:+48603509680">603 509 680</a><br><a href="mailto:biuro@plantum.pl">biuro@plantum.pl</a><br>Warszawa: <a href="tel:+48221109465">22 110 94 65</a></span>
+  <span class="prawa"><span>© 2026 Plantum</span>
+  <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=plantum.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </span>
+ </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
